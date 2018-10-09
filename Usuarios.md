@@ -1,0 +1,6 @@
+### Descripcion
+Pantalla donde se registra el usuario 
+### Datos 
+id, username, nombre, password, rol.
+### Sentencia
+CALL sp_usuario_nuevo(id, username, nombre, password, rol);
