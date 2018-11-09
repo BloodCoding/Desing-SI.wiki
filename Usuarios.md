@@ -35,7 +35,7 @@ Filtro: Es una función interna realizada para verificar que lo que se esta escr
 Pantalla que nos despliega después de pulsar el botón de "Add Usuario" para poder agregar los datos correspondientes de un nuevo usuario.
 ### Datos
 username, nombre, password, rol.
-### Sentancias
+### Sentencias
 Agregar Nuevo: CALL sp_usuario_nuevo(id, username, nombre, password, rol);
 
 Cancelar: Cancela la operación sin guardar datos.
@@ -46,7 +46,7 @@ Cancelar: Cancela la operación sin guardar datos.
 Pantalla que nos despliega después de pulsar el botón de "Editar Usuario" para poder editar los datos correspondientes al usuario seleccionado.
 ### Datos
 username, nombre, password, rol.
-### Sentancias
+### Sentencias
 Editar Usuario: CALL sp_usuario_modificar(id, username, nombre, password, rol);
 
 Cancelar: Cancela la operación sin guardar datos.
