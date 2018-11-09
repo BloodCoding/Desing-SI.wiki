@@ -30,6 +30,7 @@
 1. El usuario debe de ser capaz de agregar un nuevo producto.
 2. Se podrá visualizar todos los productos.
 3. Se debe poder editar el producto, este solo lo podrá hacer el administrador.
+
 ## Bloque Cajas
 ### Operaciones con Cajas
 #### Consideraciones
