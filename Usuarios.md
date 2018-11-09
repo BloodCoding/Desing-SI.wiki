@@ -8,7 +8,7 @@ username, password, clave.
 Acceder: CALL sp_usuario_existe(username, password, clave);
 
 ##Inicio
-![](https://github.com/BloodCoding/Desing-SI/blob/master/imagenes/Ventana%20inicial.png?raw=true)
+
 ### Descripción
 En esta pantalla se podrá acceder a los distintos procesos que requerirá la aplicación.
 
