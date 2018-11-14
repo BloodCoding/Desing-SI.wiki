@@ -4,4 +4,3 @@ Esta pantalla nos permite iniciar una caja con el usuario ingresado, teniendo do
 ### Datos
 Id, cantidad, estado, apertura, cierre
 ### Sentencias
-CALL sp_cajas_nuevo(Id, cantidad, estado, apertura, cierre);
