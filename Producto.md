@@ -1,12 +1,10 @@
 ## Producto
-![](https://github.com/BloodCoding/Desing-SI/blob/master/imagenes/Producto_botones.PNG?raw=true)
+![](https://github.com/BloodCoding/Desing-SI/blob/master/imagenes/Productos.PNG?raw=true)
 ### Descripción
-Pantalla donde nos muestra los productos, y nos permita acceder a las demás acciones de los productos.
+Pantalla donde nos muestra los productos y toda su información, también nos permite buscar algún producto por medio del filtro al igual que nos permite agregar un nuevo producto al igual que editarlo al seleccionar el producto.
 ### Datos
-Id, codigoBarras, precio, ultimaEntrada, stock, categoría.
+Id, codigoBarras, precio, ultimaEntrada, stock, categoría, descripción.
 ### Sentencias
 Nuevo: CALL sp_productos_nuevo(Id, codigoBarras, precio, ultimaEntrada, stock, categoría);
 
 Modificar: CALL sp_productos_modificar(Id, codigoBarras, precio, ultimaEntrada, stock, categoría);
-
-Eliminar: CALL sp_productos_eliminar(Id, codigoBarras, precio, ultimaEntrada, stock, categoría);
