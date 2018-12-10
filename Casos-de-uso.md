@@ -20,4 +20,4 @@ https://drive.google.com/file/d/1vNTYIdGXP0AcsZonJD14oQGygEsgDbcU/view?usp=shari
 ## Movimientos de caja
 https://drive.google.com/file/d/1-WNev8CQJ_8EfHpTvjUAk_CdxDL7roUP/view?usp=sharing
 ## Reportes
-https://drive.google.com/file/d/1nrpwj03V1RT8-PP2Y-kIQhzKzbsmPVTu/view?usp=sharing
+https://drive.google.com/file/d/1BhFx2UCJLZaumyOncEQfOe7K-eD53aXU/view?usp=sharing
